@@ -5,16 +5,16 @@
     "restricted": true,
     "resources": {
         "memory": {
-            "free": 80692916224,
+            "free": 80734736384,
             "total": 98865946624,
-            "resident_set_memory": 6291456
+            "resident_set_memory": 2752512
         },
-        "load_average": [0.7, 0.84, 1.26],
+        "load_average": [1.05, 0.9, 1.26],
         "hardware_concurrency": 24
     },
     "features": ["api", "asm", "http", "tls"],
     "results": {
-        "diff_current": 75000,
+        "diff_current": 0,
         "shares_good": 0,
         "shares_total": 0,
         "avg_time": 0,
@@ -23,18 +23,18 @@
         "best": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
         "error_log": []
     },
-    "algo": "rx/0",
+    "algo": null,
     "connection": {
-        "pool": "127.0.0.1:33334",
-        "ip": "127.0.0.1",
+        "pool": "",
+        "ip": null,
         "uptime": 0,
-        "uptime_ms": 3,
+        "uptime_ms": 0,
         "ping": 0,
         "failures": 0,
         "tls": null,
         "tls-fingerprint": null,
-        "algo": "rx/0",
-        "diff": 75000,
+        "algo": null,
+        "diff": 0,
         "accepted": 0,
         "rejected": 0,
         "avg_time": 0,
