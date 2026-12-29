@@ -1,15 +1,15 @@
 {
     "id": "2e430ced95fd8f88",
     "worker_id": "bnd673a",
-    "uptime": 0,
+    "uptime": 21,
     "restricted": true,
     "resources": {
         "memory": {
-            "free": 182579695616,
+            "free": 182522413056,
             "total": 197840269312,
             "resident_set_memory": 2359296
         },
-        "load_average": [3.07, 3.04, 2.78],
+        "load_average": [2.61, 2.93, 2.76],
         "hardware_concurrency": 48
     },
     "features": ["api", "asm", "http", "tls"],
