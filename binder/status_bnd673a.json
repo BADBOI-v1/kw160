@@ -1,20 +1,20 @@
 {
-    "id": "60455c89517785af",
+    "id": "a3b6b83bf2f06295",
     "worker_id": "bnd673a",
-    "uptime": 63,
+    "uptime": 0,
     "restricted": true,
     "resources": {
         "memory": {
-            "free": 174551990272,
-            "total": 197840293888,
-            "resident_set_memory": 2359296
+            "free": 80692916224,
+            "total": 98865946624,
+            "resident_set_memory": 6291456
         },
-        "load_average": [2.15, 2.22, 1.72],
-        "hardware_concurrency": 48
+        "load_average": [0.7, 0.84, 1.26],
+        "hardware_concurrency": 24
     },
     "features": ["api", "asm", "http", "tls"],
     "results": {
-        "diff_current": 0,
+        "diff_current": 75000,
         "shares_good": 0,
         "shares_total": 0,
         "avg_time": 0,
@@ -23,18 +23,18 @@
         "best": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
         "error_log": []
     },
-    "algo": null,
+    "algo": "rx/0",
     "connection": {
-        "pool": "",
-        "ip": null,
+        "pool": "127.0.0.1:33334",
+        "ip": "127.0.0.1",
         "uptime": 0,
-        "uptime_ms": 0,
+        "uptime_ms": 3,
         "ping": 0,
         "failures": 0,
         "tls": null,
         "tls-fingerprint": null,
-        "algo": null,
-        "diff": 0,
+        "algo": "rx/0",
+        "diff": 75000,
         "accepted": 0,
         "rejected": 0,
         "avg_time": 0,
@@ -46,11 +46,11 @@
     "kind": "worker",
     "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "cpu": {
-        "brand": "AMD EPYC-Milan Processor",
-        "family": 25,
-        "model": 1,
+        "brand": "Intel Core Processor (Haswell, no TSX)",
+        "family": 6,
+        "model": 60,
         "stepping": 1,
-        "proc_info": 10489617,
+        "proc_info": 198337,
         "aes": true,
         "avx2": true,
         "x64": true,
@@ -58,14 +58,14 @@
         "l2": 0,
         "l3": 0,
         "cores": 0,
-        "threads": 48,
+        "threads": 24,
         "packages": 1,
         "nodes": 0,
         "backend": "basic/1",
-        "msr": "ryzen_19h",
-        "assembly": "ryzen",
+        "msr": "intel",
+        "assembly": "intel",
         "arch": "x86_64",
-        "flags": ["aes", "avx", "avx2", "bmi2", "osxsave", "pdpe1gb", "sse2", "ssse3", "sse4.1", "popcnt", "vm"]
+        "flags": ["aes", "avx", "avx2", "bmi2", "osxsave", "sse2", "ssse3", "sse4.1", "popcnt", "vm"]
     },
     "donate_level": 1,
     "paused": false,
